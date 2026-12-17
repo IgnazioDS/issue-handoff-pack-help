@@ -15,5 +15,7 @@ h1 { margin-top: 0; font-size: clamp(1.85rem, 5vw, 2.65rem); line-height: 1.15; 
 h2 { margin-top: 1.65rem; line-height: 1.2; }
 p, li { max-width: 62ch; }
 a { color: #45308f; }
+.primary { display: inline-block; padding: .55rem 1rem; border-radius: 8px; background: #135340; color: white; font-weight: 720; text-decoration: none; }
+.primary:hover { background: #0d412f; }
 a:focus-visible { outline: 2px solid #5132aa; outline-offset: 3px; }
 footer { margin-bottom: 2rem; }

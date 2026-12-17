@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Export a Jira work item and selected evidence in a ZIP you can open offline.">
+  <link rel="icon" href="./icon.png">
+  <title>Issue Handoff Pack</title>
+  <script type="module" crossorigin src="./assets/index-1aAgcDXb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DfPX0mQ4.css">
+</head>
+<body>
+  <main>
+    <header class="heading">
+      <img src="./icon.png" width="40" height="40" alt="">
+      <div><h1>Issue Handoff Pack</h1><p>Share a Jira work item as an offline ZIP.</p></div>
+    </header>
+    <p id="status" class="notice" role="status">Reading the work item from Jira…</p>
+    <div id="workspace" class="workspace" hidden>
+      <section class="panel choose" aria-labelledby="choose-title">
+        <header><h2 id="choose-title">Choose what to include</h2><p>The issue key, title, type and status are always included.</p></header>
+        <fieldset id="selection" aria-label="Packet content">
+        <label id="description-choice" class="choice"><input type="checkbox" id="description"><span><strong>Issue description</strong><small>Include the description as readable text.</small></span></label>
+        <details id="comments">
+          <summary><span>Comments</span><span class="count" id="comment-count">–</span></summary>
+          <p id="comment-status" class="detail-note" role="status"></p>
+          <button class="quiet" id="retry-comments" type="button" hidden>Reload comments</button>
+          <div class="choices" id="comment-list"></div>
+        </details>
+        <details id="attachments" open>
+          <summary><span>Attachments</span><span class="count" id="attachment-count">–</span></summary>
+          <p class="detail-note">Choose up to 25 MB. Each file can be up to 10 MB.</p>
+          <div class="choices" id="file-list"></div>
+        </details>
+        </fieldset>
+      </section>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-head"><h2 id="preview-title">Packet preview</h2><span class="pill">ZIP</span></div>
+        <div class="issue"><span id="key" class="key"></span><h3 id="summary"></h3><span id="issue-meta" class="detail-note"></span></div>
+        <dl><div><dt>Description</dt><dd id="description-total">Excluded</dd></div>
+          <div><dt>Comments</dt><dd id="comment-total">0 selected</dd></div>
+          <div><dt>Attachments</dt><dd id="file-total">0 selected</dd></div></dl>
+        <p class="detail-note">The ZIP includes a readable HTML page and a file manifest. It is assembled on this device.</p>
+        <p class="detail-note">Jira permissions do not follow a downloaded file. Check the recipient before sharing.</p>
+        <div id="actions">
+          <button id="prepare" class="primary" type="button">Prepare ZIP</button>
+          <a id="download" class="primary" hidden download>Download ZIP</a>
+        </div>
+        <p id="export-status" class="detail-note" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
