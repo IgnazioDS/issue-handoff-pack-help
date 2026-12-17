@@ -1,0 +1,1 @@
+Check complete. Payment status and recovery looked good in the checkout sandbox.

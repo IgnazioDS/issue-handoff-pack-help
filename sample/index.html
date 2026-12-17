@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SHOP-218 • Verify checkout timeout recovery</title><style>
+body{font:16px/1.6 system-ui,sans-serif;color:#142720;background:#f6faf8;margin:0}main{max-width:760px;margin:0 auto;padding:48px 24px}h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:6px 0 14px}h2{font-size:1.2rem}h3{font-size:1rem;margin:0}section{border-top:1px solid #cbd9d1;margin-top:24px;padding-top:12px}article{padding:10px 0}time,.meta{color:#425b51}.body{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#076047}
+@media print{body{background:white}main{padding:0}a{color:inherit}}
+</style></head><body><main><header><strong>SHOP-218</strong><h1>Verify checkout timeout recovery</h1>
+<p class="meta">Ready for review · Task<br>Exported 2026-12-17T13:52:46.622Z · Last updated 2026-12-17T13:30:00Z</p></header>
+<section><h2>Description</h2><p class="body">Check the timeout flow using the sandbox account. Confirm that the retry keeps the original payment reference.</p></section><section><h2>Selected comments</h2>
+    <article><h3>Maya Chen</h3><time>2026-12-17T13:35:00Z</time>
+    <p class="body">Confirmed in the sandbox. The retry kept the payment reference and did not create an extra order.</p></article></section><section><h2>Selected files</h2><ul>
+    <li><a download href="attachments/checkout-results.txt">checkout-results.txt</a></li>
+    </ul></section><footer class="meta"><p>Contains the items selected at export. Keep the attachments folder next to this page.</p></footer></main></body></html>

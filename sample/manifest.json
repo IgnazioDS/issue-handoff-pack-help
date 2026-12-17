@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "capturedAt": "2026-12-17T13:52:46.622Z",
+  "issue": {
+    "key": "SHOP-218",
+    "type": "Task",
+    "status": "Ready for review",
+    "summary": "Verify checkout timeout recovery",
+    "updated": "2026-12-17T13:30:00Z"
+  },
+  "descriptionIncluded": true,
+  "selectedComments": 1,
+  "files": [
+    {
+      "originalName": "checkout-results.txt",
+      "bytes": 81,
+      "sha256": "5e0ae5f679191335c686ccd316a750ed2a940b884d81f710b13ff380a4789211",
+      "path": "attachments/checkout-results.txt"
+    }
+  ]
+}
