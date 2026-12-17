@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Issue Handoff Pack for Jira | Help</title>
+  <link rel="icon" href="./icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><nav aria-label="Help navigation">
+    <a class="brand" href="./" aria-current="page"><img src="./icon.png" alt="">Issue Handoff Pack</a>
+    <a href="./privacy/">Privacy</a><a href="#support">Support</a>
+  </nav></header>
+  <main>
+    <h1>Prepare an offline Jira handoff</h1>
+    <p>Pack a work item and selected content into a ZIP so a recipient can read it offline.</p>
+    <ol>
+      <li>In Jira Cloud, open the work item, choose <strong>View app actions</strong> and select <strong>Issue Handoff Pack</strong>.</li>
+      <li>Check the issue description, comments and attachments you want to share. The issue key, title, type and status are included automatically.</li>
+      <li>Review the preview, choose <strong>Prepare ZIP</strong>, then <strong>Download ZIP</strong>.</li>
+      <li>Extract the ZIP and open <strong>index.html</strong>. Keep the attachments folder next to the HTML page so the file links work.</li>
+    </ol>
+    <h2>Files and limits</h2>
+    <p>The manifest lists each exported attachment’s path, byte count and SHA-256 hash. Comment and description formatting is flattened to text. Up to 200 recent comments are available for selection. Each file can be up to 10 MB, with up to 25 MB per download.</p>
+    <p>Jira’s permissions govern what the app can read. Check the recipient and contents before sharing a downloaded packet.</p>
+    <h2 id="support">Support</h2>
+    <p><a href="https://github.com/IgnazioDS/issue-handoff-pack-help/issues">Open a support issue</a> for setup questions or bugs. Describe the steps and use synthetic text or files for examples. For private or security reports, use <a href="https://ignaziodesantis.com/">the developer’s contact page</a> with the subject <strong>Issue Handoff Pack</strong>.</p>
+  </main>
+  <footer><a href="./privacy/">Privacy notice</a></footer>
+</body>
+</html>
