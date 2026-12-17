@@ -14,8 +14,9 @@ async function run(load) {
     const data = await load();
     const checked = await verifyPacket(new Uint8Array(data), globalThis.fflate.unzipSync);
     const failures = checked.filter(item => !item.matches).length;
-    status.textContent = failures ? `${failures} files need attention.` : checked.length ?
-      `All ${checked.length} attachment${checked.length === 1 ? '' : 's'} match the manifest.` : 'This handoff contains no attachments to verify.';
+    status.textContent = failures ? `${failures} ${failures === 1 ? 'file needs' : 'files need'} attention.` :
+      checked.length === 1 ? 'The attachment matches the manifest.' :
+      checked.length ? `All ${checked.length} attachments match the manifest.` : 'This handoff contains no attachments to verify.';
     results.replaceChildren(...checked.map(item => {
       const li = document.createElement('li');
       li.textContent = `${item.reason} — ${item.path}`;
